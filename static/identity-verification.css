@@ -16,7 +16,7 @@
 }
 
   * { box-sizing: border-box; }
-  html { min-width: 320px; background: var(--iv-bg); }
+  html { min-width: 0; background: var(--iv-bg); }
   body { margin: 0; min-height: 100vh; color: var(--iv-ink); background: radial-gradient(ellipse at 50% 24%, rgba(255,255,255,.58) 0%, transparent 70%), linear-gradient(125deg,#F8F6F1 0%,var(--iv-bg) 58%,#EAE4DA 100%); font-family: var(--iv-font); line-height: 1.7; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   button, input, select { font: inherit; }
