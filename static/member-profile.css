@@ -4,23 +4,24 @@
 ========================= */
 
 :root {
-    --rt-bg: #f4f4f4;
-    --rt-surface: #ffffff;
-    --rt-ink: #222222;
-    --rt-muted: #666666;
-    --rt-label: #666666;
-    --rt-line: #c8c8c8;
-
-    --rt-navy: #333333;
-    --rt-navy-strong: #333333;
-
-    --rt-olive: #6b7340;
-    --rt-danger: #d93025;
-    --rt-success: #1f7a57;
-
+    --rt-bg: #F3F0E9;
+    --rt-surface: #FFFFFF;
+    --rt-ink: #35362F;
+    --rt-muted: #706B64;
+    --rt-label: #706B64;
+    --rt-line: #D8D2C6;
+    --rt-navy: #696B53;
+    --rt-navy-strong: #555742;
+    --rt-olive: #696B53;
+    --rt-danger: #B34B45;
+    --rt-success: #54745B;
     --rt-header: #76513B;
-
-    --rt-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    --rt-shadow: 0 2px 8px rgba(53, 54, 47, .05);
+    --rt-beige: #EAE4DA;
+    --rt-accent: #B87961;
+    --rt-font-main: "Noto Sans JP", sans-serif;
+    --rt-font-heading: "Cormorant Garamond", serif;
+    --rt-font-section: "Noto Serif JP", serif;
 }
 
 /* =========================
@@ -37,7 +38,15 @@ body {
     min-height: 100%;
     background: var(--rt-bg);
     color: var(--rt-ink);
-    font-family: Arial, "Yu Gothic", "Meiryo", sans-serif;
+    font-family: var(--rt-font-main);
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 24%, rgba(255, 255, 255, .58) 0%, transparent 70%),
+        linear-gradient(125deg, #F8F6F1 0%, var(--rt-bg) 58%, var(--rt-beige) 100%);
+    line-height: 1.7;
 }
 
 button,
@@ -114,7 +123,7 @@ a {
     justify-self: center;
 
     color: #fff;
-    font-family: "Cormorant Garamond", serif;
+    font-family: var(--rt-font-heading);
     font-size: 32px;
     font-weight: 500;
     letter-spacing: .04em;
@@ -154,7 +163,9 @@ a {
 .intro h2 {
     margin: 0;
     color: var(--rt-navy);
-    font-size: 17px;
+    font-family: var(--rt-font-section);
+    font-size: 20px;
+    font-weight: 600;
 }
 
 .intro p {
@@ -212,7 +223,7 @@ a {
     padding: 16px;
 
     border: 1px solid var(--rt-line);
-    border-radius: 0;
+    border-radius: 8px;
 
     background: var(--rt-surface);
     box-shadow: var(--rt-shadow);
@@ -232,8 +243,10 @@ a {
 
     border-bottom: 1px solid var(--rt-line);
 
-    color: var(--rt-navy);
-    font-size: 16px;
+    color: var(--rt-ink);
+    font-family: var(--rt-font-section);
+    font-size: 18px;
+    font-weight: 600;
 }
 
 .section-title svg {
@@ -320,7 +333,7 @@ a {
     padding: 10px 12px;
 
     border: 1px solid var(--rt-line);
-    border-radius: 0;
+    border-radius: 4px;
 
     background: #fff;
     color: var(--rt-ink);
@@ -328,8 +341,8 @@ a {
 
 .control:focus {
     outline: none;
-    border-color: var(--rt-navy);
-    box-shadow: 0 0 0 2px rgba(51, 51, 51, 0.08);
+    border-color: var(--rt-olive);
+    box-shadow: 0 0 0 2px rgba(105, 107, 83, .14);
 }
 
 .control.is-invalid {
@@ -385,7 +398,7 @@ a {
     justify-content: center;
 
     border: 1px solid var(--rt-line);
-    border-radius: 0;
+    border-radius: 5px;
 
     background: #fff;
     padding: 8px 12px;
@@ -407,7 +420,7 @@ a {
 
 .save-btn {
     border: 1px solid var(--rt-navy);
-    border-radius: 0;
+    border-radius: 5px;
 
     background: var(--rt-navy);
     padding: 8px 14px;
@@ -426,7 +439,7 @@ a {
 
 .edit-btn {
     border: 1px solid var(--rt-line);
-    border-radius: 0;
+    border-radius: 5px;
 
     background: #fff;
     padding: 8px 14px;
@@ -461,7 +474,7 @@ a {
 
     transform: translateX(-50%);
 
-    border-radius: 0;
+    border-radius: 6px;
     padding: 12px 16px;
 
     color: #fff;
@@ -510,7 +523,7 @@ a {
     width: min(100%, 420px);
 
     background: #fff;
-    border-radius: 0;
+    border-radius: 8px;
     padding: 20px;
 }
 
@@ -545,7 +558,7 @@ a {
 
 .dialog-ok {
     border: 0;
-    border-radius: 0;
+    border-radius: 5px;
 
     background: var(--rt-navy);
     color: #fff;
@@ -573,7 +586,9 @@ a {
     margin: 0 auto;
     padding: 32px 20px 64px;
 
-    background: #fff;
+    border: 1px solid var(--rt-line);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .82);
     min-height: 100vh;
 }
 

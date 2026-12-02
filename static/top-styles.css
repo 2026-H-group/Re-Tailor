@@ -5,13 +5,13 @@
 ======================================== */
 
 :root {
-    --bg: #f4f4f4;
-    --white: #ffffff;
-    --border: #c8c8c8;
-    --border-dark: #333;
-    --text: #222;
-    --sub: #666;
-    --accent: #333;
+    --bg: #F3F0E9;
+    --white: #FFFFFF;
+    --border: #D8D2C6;
+    --border-dark: #35362F;
+    --text: #35362F;
+    --sub: #706B64;
+    --accent: #696B53;
 }
 
 * {
@@ -24,10 +24,12 @@ html {
 
 body {
     margin: 0;
-    background: var(--bg);
+    background:
+        radial-gradient(ellipse at 50% 24%, rgba(255, 255, 255, .58) 0%, transparent 70%),
+        linear-gradient(125deg, #F8F6F1 0%, var(--bg) 58%, #EAE4DA 100%);
     color: var(--text);
-    font-family: Arial, "Yu Gothic", "Meiryo", sans-serif;
-    line-height: 1.6;
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.7;
 }
 
 /* ========================================
@@ -612,7 +614,9 @@ a {
 
     color: var(--color-text);
     font-family: var(--font-main);
-    background: var(--color-background);
+    background:
+        radial-gradient(ellipse at 50% 24%, rgba(255, 255, 255, .58) 0%, transparent 70%),
+        linear-gradient(125deg, #F8F6F1 0%, var(--color-background) 58%, var(--color-beige) 100%);
 }
 
 .home-page button,
@@ -710,10 +714,7 @@ a {
     isolation: isolate;
     padding: clamp(52px, 8vw, 92px) 28px;
     border: 1px solid rgba(216, 210, 198, 0.8);
-<<<<<<< HEAD
     background: var(--color-surface);
-=======
-    background-color: #fff;
 }
 
 .home-page .hero-card::before {
@@ -729,7 +730,6 @@ a {
     background-position: center;
     background-repeat: no-repeat;
     filter: blur(4px);
->>>>>>> main
 }
 
 .home-page .hero-mark {

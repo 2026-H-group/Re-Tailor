@@ -3,7 +3,7 @@
    フォント
 ======================================== */
 
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600&display=swap");
 
 
 /* ========================================
@@ -22,13 +22,14 @@
     --color-text: #35362F;
     --color-text-sub: #706B64;
 
-    --color-beige: #EAE4D9;
-    --color-border: #D8D2C8;
+    --color-beige: #EAE4DA;
+    --color-border: #D8D2C6;
 
-    --color-danger: #B85C50;
+    --color-danger: #B34B45;
 
     --font-main: "Noto Sans JP", sans-serif;
     --font-brand: "Cormorant Garamond", serif;
+    --font-section: "Noto Serif JP", serif;
 }
 
 
@@ -52,7 +53,9 @@ body {
     flex-direction: column;
 
     color: var(--color-text);
-    background: var(--color-background);
+    background:
+        radial-gradient(ellipse at 50% 24%, rgba(255, 255, 255, .58) 0%, transparent 70%),
+        linear-gradient(125deg, #F8F6F1 0%, var(--color-background) 58%, var(--color-beige) 100%);
 
     font-family: var(--font-main);
     font-size: 14px;
@@ -167,6 +170,7 @@ h1 {
     margin: 10px 0;
 
     color: var(--color-text);
+    font-family: var(--font-section);
 
     font-size: 26px;
     font-weight: 700;

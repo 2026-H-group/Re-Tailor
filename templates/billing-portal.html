@@ -3,26 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#76513B">
   <title>お支払い方法 | Re:Tailor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../static/member-profile.css">
   <link rel="stylesheet" href="../static/payment-method.css">
+  <link rel="stylesheet" href="../static/identity-verification.css">
     <link rel="stylesheet" href="../static/common-footer.css">
     <script src="../static/common-footer.js" defer></script>
 </head>
 <body>
-  <main class="payment-page">
-    <a class="payment-back" href="./member-profile.html" aria-label="会員情報へ戻る">← 会員情報へ戻る</a>
-    <p class="payment-eyebrow">PAYMENT SETTINGS</p>
-    <h1>お支払い方法の変更</h1>
-    <p class="payment-description">次回のお買い物に使用するカード情報を更新できます。</p>
+  <header class="topbar">
+    <a class="back-link" href="member-profile.html" aria-label="会員情報ページへ戻る"><span aria-hidden="true">←</span></a>
+    <a class="brand" href="top-index.html">Re:Tailor</a>
+    <span class="header-spacer" aria-hidden="true"></span>
+  </header>
 
-    <section class="payment-card" aria-labelledby="currentPaymentTitle">
-      <h2 id="currentPaymentTitle">現在のお支払い方法</h2>
-      <p id="currentPayment" aria-live="polite">読み込み中...</p>
+  <main class="page-shell payment-page">
+    <p class="eyebrow">PAYMENT SETTINGS</p>
+    <h1>お支払い方法の変更</h1>
+    <p class="lead payment-description">次回のお買い物に使用するカード情報を更新できます。</p>
+
+    <section class="account-card payment-card" aria-labelledby="currentPaymentTitle">
+      <div class="card-heading">
+        <div>
+          <p class="section-kicker">CURRENT PAYMENT</p>
+          <h2 id="currentPaymentTitle">現在のお支払い方法</h2>
+        </div>
+      </div>
+      <p id="currentPayment" class="card-copy payment-value" aria-live="polite">読み込み中...</p>
     </section>
 
-    <form id="paymentForm" class="payment-form">
-      <h2>新しいカード情報</h2>
+    <form id="paymentForm" class="payment-form account-card" aria-labelledby="paymentFormTitle">
+      <div class="card-heading">
+        <div>
+          <p class="section-kicker">PAYMENT METHOD</p>
+          <h2 id="paymentFormTitle">新しいカード情報</h2>
+        </div>
+      </div>
       <label for="cardBrand">カードブランド
         <select id="cardBrand" name="brand" required>
           <option value="visa">VISA</option>

@@ -1,551 +1,536 @@
-<<<<<<< HEAD
-:root{--bg:#f4f4f4;--white:#fff;--text:#222;--sub:#666;--line:#c8c8c8;--accent:#333;--olive:#3f4a2e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,"Yu Gothic","Meiryo",sans-serif;line-height:1.6}a{color:inherit}.topbar{height:72px;padding:0 28px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#fff;border-bottom:1px solid var(--line)}.back-link,.brand,.cart-link{text-decoration:none}.back-link{font-size:25px}.brand{font-size:24px;font-weight:700;letter-spacing:.03em}.cart-link{justify-self:end;padding:7px 14px;border:1px solid var(--accent);font-size:13px}.page-shell{max-width:1100px;margin:0 auto;padding:48px 28px 80px}.profile-head{display:flex;align-items:center;gap:24px;padding:28px 30px;background:#fff;border:1px solid var(--line)}.avatar{width:112px;height:112px;display:grid;place-items:center;border:2px solid #c8c5bc;border-radius:50%;background:#f5f3ef;font-size:42px}.profile-copy{flex:1}.eyebrow{margin:0;color:var(--sub);font-size:12px;font-weight:700;letter-spacing:.16em}.profile-copy h1{margin:4px 0 2px;font-size:28px}.profile-copy p{margin:0;color:var(--sub)}.rating{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px}.rating span:first-child,.review-card strong{letter-spacing:2px}.rating span:first-child{color:#222}.edit-button{padding:10px 20px;border:1px solid var(--line);background:#fff;text-decoration:none}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:28px 0 20px}.tab{padding:15px;border:1px solid var(--line);background:#fff;font:inherit;cursor:pointer}.tab.active{background:var(--accent);color:#fff}.tab-panel{display:none;padding:28px;background:#fff;border:1px solid var(--line)}.tab-panel.active{display:block}.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.panel-heading h2{margin:0;font-size:21px}.panel-heading span{color:var(--sub);font-size:13px}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product-card{padding-bottom:16px;border:1px solid var(--line);background:#fff;text-decoration:none;overflow:hidden}.product-image{aspect-ratio:4/3;display:grid;place-items:center;background:#e9e8e3;color:var(--sub);font-size:13px}.product-card h3,.product-card p,.product-card>a{margin-left:14px;margin-right:14px}.product-card h3{margin-top:12px;margin-bottom:2px;font-size:16px}.product-card p{margin-top:0;font-weight:700}.product-card>a{color:var(--sub);font-size:13px}.review-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review-card{padding:20px;border:1px solid var(--line)}.review-card strong{color:#222}.review-card time{float:right;color:var(--sub);font-size:12px}.review-card h3{font-size:16px;margin:20px 0 8px}.review-card p{margin:0;font-size:14px}.edit-shell{max-width:720px;margin:0 auto;padding:55px 24px}.edit-shell h1{margin:5px 0 28px;font-size:30px}.edit-form{padding:30px;background:#fff;border:1px solid var(--line)}.edit-form label{display:block;margin-bottom:20px;font-size:14px;font-weight:700}.edit-form input,.edit-form textarea{display:block;width:100%;margin-top:7px;padding:11px 12px;border:1px solid var(--line);font:inherit}.form-actions{display:flex;justify-content:flex-end;gap:12px;align-items:center;margin-top:25px}.form-actions a,.form-actions button{padding:10px 18px;border:1px solid var(--accent);background:#fff;font:inherit;text-decoration:none;cursor:pointer}.form-actions button{background:var(--olive);color:#fff}.form-actions a{border-color:var(--line)}#formStatus{min-height:22px;color:var(--olive);font-size:13px}@media(max-width:700px){.topbar{padding:0 15px}.brand{font-size:20px}.page-shell{padding:30px 14px}.profile-head{align-items:flex-start;flex-wrap:wrap;padding:22px}.avatar{width:84px;height:84px;font-size:30px}.edit-button{width:100%;text-align:center}.product-grid,.review-list{grid-template-columns:1fr}.tab{padding:12px 5px;font-size:13px}}
-:root{--bg:#f4f4f4;--white:#fff;--text:#222;--sub:#666;--line:#c8c8c8;--accent:#333;--olive:#3f4a2e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,"Yu Gothic","Meiryo",sans-serif;line-height:1.6}a{color:inherit}.topbar{height:72px;padding:0 28px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#fff;border-bottom:1px solid var(--line)}.back-link,.brand,.cart-link{text-decoration:none}.back-link{font-size:25px}.brand{font-size:24px;font-weight:700;letter-spacing:.03em}.cart-link{justify-self:end;padding:7px 14px;border:1px solid var(--accent);font-size:13px}.page-shell{max-width:1100px;margin:0 auto;padding:48px 28px 80px}.profile-head{display:flex;align-items:center;gap:24px;padding:28px 30px;background:#fff;border:1px solid var(--line)}.avatar{width:112px;height:112px;display:grid;place-items:center;overflow:hidden;border:2px solid #c8c5bc;border-radius:50%;background:#f5f3ef;font-size:42px}.avatar img{width:100%;height:100%;object-fit:cover}.profile-copy{flex:1}.eyebrow{margin:0;color:var(--sub);font-size:12px;font-weight:700;letter-spacing:.16em}.profile-copy h1{margin:4px 0 2px;font-size:28px}.profile-copy p{margin:0;color:var(--sub)}.rating{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px}.rating span:first-child,.review-card strong{letter-spacing:2px}.rating span:first-child{color:#222}.edit-button{padding:10px 20px;border:1px solid var(--line);background:#fff;text-decoration:none}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:28px 0 20px}.tab{padding:15px;border:1px solid var(--line);background:#fff;font:inherit;cursor:pointer}.tab.active{background:var(--accent);color:#fff}.tab-panel{display:none;padding:28px;background:#fff;border:1px solid var(--line)}.tab-panel.active{display:block}.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.panel-heading h2{margin:0;font-size:21px}.panel-heading span{color:var(--sub);font-size:13px}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product-card{padding-bottom:16px;border:1px solid var(--line);background:#fff;text-decoration:none;overflow:hidden}.product-image{aspect-ratio:4/3;display:grid;place-items:center;background:#e9e8e3;color:var(--sub);font-size:13px}.product-card h3,.product-card p,.product-card>a{margin-left:14px;margin-right:14px}.product-card h3{margin-top:12px;margin-bottom:2px;font-size:16px}.product-card p{margin-top:0;font-weight:700}.product-card>a{color:var(--sub);font-size:13px}.review-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review-card{padding:20px;border:1px solid var(--line)}.review-card strong{color:#222}.review-card time{float:right;color:var(--sub);font-size:12px}.review-card h3{font-size:16px;margin:20px 0 8px}.review-card p{margin:0;font-size:14px}.edit-shell{max-width:720px;margin:0 auto;padding:55px 24px}.edit-shell h1{margin:5px 0 28px;font-size:30px}.edit-form{padding:30px;background:#fff;border:1px solid var(--line)}.edit-form label{display:block;margin-bottom:20px;font-size:14px;font-weight:700}.edit-form input,.edit-form textarea{display:block;width:100%;margin-top:7px;padding:11px 12px;border:1px solid var(--line);font:inherit}.form-actions{display:flex;justify-content:flex-end;gap:12px;align-items:center;margin-top:25px}.form-actions a,.form-actions button{padding:10px 18px;border:1px solid var(--accent);background:#fff;font:inherit;text-decoration:none;cursor:pointer}.form-actions button{background:var(--olive);color:#fff}.form-actions a{border-color:var(--line)}#formStatus{min-height:22px;color:var(--olive);font-size:13px}@media(max-width:700px){.topbar{padding:0 15px}.brand{font-size:20px}.page-shell{padding:30px 14px}.profile-head{align-items:flex-start;flex-wrap:wrap;padding:22px}.avatar{width:84px;height:84px;font-size:30px}.edit-button{width:100%;text-align:center}.product-grid,.review-list{grid-template-columns:1fr}.tab{padding:12px 5px;font-size:13px}}
-=======
-
-/* =========================
-   デザイントークン
-========================= */
-
 :root {
-    --bg: #f4f4f4;
-    --white: #fff;
-    --text: #222;
-    --sub: #666;
-    --line: #c8c8c8;
-    --accent: #333;
-    --olive: #3f4a2e;
-    --error: #a33b3b;
+    --color-primary: #696B53;
+    --color-primary-hover: #555742;
+    --color-header: #76513B;
+    --color-background: #F3F0E9;
+    --color-surface: #FFFFFF;
+    --color-text: #35362F;
+    --color-text-sub: #706B64;
+    --color-beige: #EAE4DA;
+    --color-border: #D8D2C6;
+    --color-divider: #E3DED4;
+    --color-accent: #B87961;
+    --color-error: #B34B45;
+    --color-success: #54745B;
+    --font-main: "Noto Sans JP", sans-serif;
+    --font-heading: "Cormorant Garamond", serif;
+    --font-section: "Noto Serif JP", serif;
 }
 
-/* =========================
-   基本設定
-========================= */
-
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
-body {
+body.my-page,
+body.profile-edit-page {
+    min-height: 100vh;
     margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: Arial, "Yu Gothic", "Meiryo", sans-serif;
-    line-height: 1.6;
+    background:
+        radial-gradient(ellipse at 50% 24%, rgba(255, 255, 255, .58) 0%, transparent 70%),
+        linear-gradient(125deg, #F8F6F1 0%, var(--color-background) 58%, var(--color-beige) 100%);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    line-height: 1.7;
 }
 
-a {
+body.my-page a,
+body.profile-edit-page a {
     color: inherit;
 }
-
-
-/* =========================
-   共通ヘッダー
-========================= */
 
 .topbar {
     width: 100%;
     height: 80px;
     padding: 0 28px;
-
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
-
-    background: #76513B;
-    color: #fff;
+    background: var(--color-header);
+    color: var(--color-surface);
 }
 
 .topbar a {
+    color: var(--color-surface);
     text-decoration: none;
 }
 
-/* 戻るボタン */
-
 .topbar .back-link {
     justify-self: start;
-
+    width: 40px;
+    height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
-
-    width: 40px;
-    height: 40px;
-
     border-radius: 50%;
-    color: #fff;
     font-size: 30px;
     line-height: 1;
-
-    transition: opacity .2s ease;
+    transition: background-color .2s ease, opacity .2s ease;
 }
 
 .topbar .back-link:hover {
-    opacity: .7;
+    background: rgba(255, 255, 255, .12);
 }
-
-/* ロゴ */
 
 .topbar .brand {
     justify-self: center;
-
-    color: #fff;
-    font-family: "Cormorant Garamond", serif;
+    color: var(--color-surface);
+    font-family: var(--font-heading);
     font-size: 32px;
     font-weight: 500;
     letter-spacing: .04em;
     line-height: 1;
-
-    transition: opacity .2s ease;
 }
-
-.topbar .brand:hover {
-    opacity: .75;
-}
-
-/* カートボタン */
 
 .topbar .cart-link {
     justify-self: end;
-
+    min-height: 36px;
+    padding: 7px 14px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
-    min-width: 64px;
-    min-height: 36px;
-    padding: 7px 14px;
-
     border: 1px solid rgba(255, 255, 255, .8);
-    color: #fff;
-    font-size: 14px;
-
-    transition:
-        background-color .2s ease,
-        color .2s ease;
+    border-radius: 5px;
+    color: var(--color-surface);
+    font-size: 13px;
+    transition: background-color .2s ease, color .2s ease;
 }
 
 .topbar .cart-link:hover {
-    background: #fff;
-    color: #76513B;
+    background: var(--color-surface);
+    color: var(--color-header);
 }
 
+.topbar a:focus-visible,
+.my-page a:focus-visible,
+.my-page button:focus-visible,
+.profile-edit-page a:focus-visible,
+.profile-edit-page button:focus-visible,
+.profile-edit-page input:focus-visible,
+.profile-edit-page textarea:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
 
-/* =========================
-   マイページ全体
-========================= */
+.topbar a:focus-visible {
+    outline-color: var(--color-surface);
+}
 
-.page-shell {
-    max-width: 1100px;
+.my-page .page-shell {
+    width: min(100% - 48px, 1100px);
     margin: 0 auto;
-    padding: 48px 28px 80px;
+    padding: 48px 0 80px;
 }
 
-
-/* =========================
-   プロフィール情報
-========================= */
-
-.profile-head {
+.my-page .profile-head {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 24px;
-
+    gap: 18px 22px;
     padding: 28px 30px;
-
-    background: var(--white);
-    border: 1px solid var(--line);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .78);
 }
 
-.avatar {
+.my-page .avatar {
     width: 112px;
     height: 112px;
-
+    flex: 0 0 112px;
     display: grid;
     place-items: center;
-    flex-shrink: 0;
-
-    border: 2px solid #c8c5bc;
+    overflow: hidden;
+    border: 2px solid var(--color-border);
     border-radius: 50%;
-    background: #f5f3ef;
-
+    background: var(--color-beige);
+    color: var(--color-primary);
     font-size: 42px;
 }
 
-.profile-copy {
-    flex: 1;
-    min-width: 0;
-}
-
-.eyebrow {
-    margin: 0;
-    color: var(--sub);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: .16em;
-}
-
-.profile-copy h1 {
-    margin: 4px 0 2px;
-    font-size: 28px;
-}
-
-.profile-copy p {
-    margin: 0;
-    color: var(--sub);
-}
-
-
-/* =========================
-   評価
-========================= */
-
-.rating {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-
-    margin-top: 12px;
-    font-size: 14px;
-}
-
-.rating span:first-child,
-.review-card strong {
-    letter-spacing: 2px;
-}
-
-.rating span:first-child {
-    color: #222;
-}
-
-
-/* =========================
-   プロフィール編集ボタン
-========================= */
-
-.edit-button {
-    display: inline-block;
-    padding: 10px 20px;
-
-    border: 1px solid var(--line);
-    background: var(--white);
-
-    text-decoration: none;
-
-    transition:
-        background .2s ease,
-        color .2s ease;
-}
-
-.edit-button:hover {
-    background: var(--accent);
-    color: var(--white);
-}
-
-
-/* =========================
-   タブ切り替え
-========================= */
-
-.tabs {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-
-    margin: 28px 0 20px;
-}
-
-.tab {
-    padding: 15px;
-
-    border: 1px solid var(--line);
-    background: var(--white);
-    color: var(--text);
-
-    font: inherit;
-    cursor: pointer;
-
-    transition:
-        background .2s ease,
-        color .2s ease;
-}
-
-.tab.active {
-    background: var(--accent);
-    color: var(--white);
-}
-
-
-/* =========================
-   タブ内のパネル
-========================= */
-
-.tab-panel {
-    display: none;
-
-    padding: 28px;
-
-    background: var(--white);
-    border: 1px solid var(--line);
-}
-
-.tab-panel.active {
-    display: block;
-}
-
-.panel-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-
-    margin-bottom: 20px;
-}
-
-.panel-heading h2 {
-    margin: 0;
-    font-size: 21px;
-}
-
-.panel-heading span {
-    color: var(--sub);
-    font-size: 13px;
-}
-
-
-/* =========================
-   商品一覧
-========================= */
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-}
-
-.product-card {
-    min-width: 0;
-    padding-bottom: 16px;
-
-    border: 1px solid var(--line);
-    background: var(--white);
-
-    text-decoration: none;
-    overflow: hidden;
-
-    transition:
-        transform .2s ease,
-        box-shadow .2s ease;
-}
-
-.product-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
-}
-
-.product-image {
-    aspect-ratio: 4 / 3;
-
-    display: grid;
-    place-items: center;
-
-    background: #e9e8e3;
-    color: var(--sub);
-    font-size: 13px;
-
-    overflow: hidden;
-}
-
-.product-image img {
+.my-page .avatar img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.product-card h3,
-.product-card p,
-.product-card > a {
-    margin-left: 14px;
-    margin-right: 14px;
+.my-page .profile-copy {
+    flex: 1;
+    min-width: 180px;
 }
 
-.product-card h3 {
-    margin-top: 12px;
-    margin-bottom: 2px;
-    font-size: 16px;
+.my-page .eyebrow,
+.profile-edit-page .eyebrow {
+    margin: 0 0 4px;
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .16em;
 }
 
-.product-card p {
-    margin-top: 0;
-    font-weight: 700;
+.my-page .profile-copy h1 {
+    margin: 0;
+    color: var(--color-text);
+    font-family: var(--font-section);
+    font-size: 28px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
 }
 
-.product-card > a {
-    color: var(--sub);
+.my-page .profile-copy > p:not(.eyebrow) {
+    margin: 2px 0 0;
+    color: var(--color-text-sub);
     font-size: 13px;
 }
 
+.my-page .rating {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 8px;
+    margin-top: 10px;
+    color: var(--color-text-sub);
+    font-size: 13px;
+}
 
-/* =========================
-   評価一覧
-========================= */
+.my-page .rating span:first-child,
+.my-page .review-card strong {
+    color: var(--color-accent);
+    letter-spacing: 2px;
+}
 
-.review-list {
+.my-page .rating strong {
+    color: var(--color-text);
+}
+
+.my-page .follow-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.my-page .follow-stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-text-sub);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.my-page .follow-stat:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.my-page .edit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 9px 14px;
+    border: 1px solid var(--color-primary);
+    border-radius: 5px;
+    background: rgba(255, 255, 255, .72);
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color .2s ease, color .2s ease;
+}
+
+.my-page .edit-button:hover {
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.my-page .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin: 28px 0 18px;
+}
+
+.my-page .tab {
+    min-height: 48px;
+    padding: 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    background: rgba(255, 255, 255, .72);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.my-page .tab:hover {
+    border-color: var(--color-primary);
+}
+
+.my-page .tab.active {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.my-page .tab-panel {
+    display: none;
+    padding: 26px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .78);
+}
+
+.my-page .tab-panel.active {
+    display: block;
+}
+
+.my-page .panel-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    margin-bottom: 20px;
+}
+
+.my-page .panel-heading h2 {
+    margin: 0;
+    color: var(--color-text);
+    font-family: var(--font-section);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.my-page .panel-heading > span {
+    color: var(--color-text-sub);
+    font-size: 13px;
+}
+
+.my-page .product-grid,
+.my-page .review-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
 }
 
-.review-card {
+.my-page .product-card {
     min-width: 0;
-    padding: 20px;
-    border: 1px solid var(--line);
+    padding-bottom: 14px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, .88);
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
 }
 
-.review-card strong {
-    color: #222;
+.my-page .product-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-primary);
 }
 
-.review-card time {
-    float: right;
-    color: var(--sub);
-    font-size: 12px;
+.my-page .product-image {
+    aspect-ratio: 4 / 3;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--color-beige);
+    color: var(--color-text-sub);
+    font-size: 13px;
 }
 
-.review-card h3 {
-    margin: 20px 0 8px;
-    font-size: 16px;
+.my-page .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
-.review-card p {
-    margin: 0;
-    font-size: 14px;
+.my-page .product-card h3,
+.my-page .product-card p,
+.my-page .product-card > a {
+    margin-right: 14px;
+    margin-left: 14px;
 }
 
-
-/* =========================
-   空の状態
-========================= */
-
-.profile-empty {
-    padding: 35px 15px;
-    color: var(--sub);
-    text-align: center;
+.my-page .product-card h3 {
+    margin-top: 12px;
+    margin-bottom: 2px;
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
 }
 
-
-/* =========================
-   プロフィール編集画面
-========================= */
-
-.edit-shell {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 55px 24px;
-}
-
-.edit-shell h1 {
-    margin: 5px 0 28px;
-    font-size: 30px;
-}
-
-.edit-form {
-    padding: 30px;
-
-    background: var(--white);
-    border: 1px solid var(--line);
-}
-
-.edit-form label {
-    display: block;
-    margin-bottom: 20px;
-
+.my-page .product-card p {
+    margin-top: 0;
+    color: var(--color-text);
     font-size: 14px;
     font-weight: 700;
 }
 
-.edit-form input,
-.edit-form textarea {
-    display: block;
-    width: 100%;
-
-    margin-top: 7px;
-    padding: 11px 12px;
-
-    border: 1px solid var(--line);
-    font: inherit;
-}
-
-.edit-form textarea {
-    resize: vertical;
-}
-
-
-/* =========================
-   編集フォームのボタン
-========================= */
-
-.form-actions {
-    display: flex;
-    justify-content: flex-end;
-    gap: 12px;
-    align-items: center;
-
-    margin-top: 25px;
-}
-
-.form-actions a,
-.form-actions button {
-    padding: 10px 18px;
-
-    border: 1px solid var(--accent);
-    background: var(--white);
-
-    font: inherit;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-.form-actions button {
-    background: var(--olive);
-    color: var(--white);
-}
-
-.form-actions a {
-    border-color: var(--line);
-}
-
-#formStatus {
-    min-height: 22px;
-    color: var(--olive);
+.my-page .product-card > a {
+    color: var(--color-primary);
     font-size: 13px;
 }
 
-
-/* =========================
-   フォーカス表示
-========================= */
-
-.topbar a:focus-visible,
-.edit-button:focus-visible,
-.tab:focus-visible,
-.product-card:focus-visible,
-.form-actions a:focus-visible,
-.form-actions button:focus-visible {
-    outline: 2px solid var(--olive);
-    outline-offset: 3px;
+.my-page .review-card {
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, .72);
 }
 
+.my-page .review-card time {
+    float: right;
+    color: var(--color-text-sub);
+    font-size: 12px;
+}
 
-/* =========================
-   スマートフォン対応
-========================= */
+.my-page .review-card h3 {
+    margin: 18px 0 8px;
+    color: var(--color-text);
+    font-size: 15px;
+}
+
+.my-page .review-card p {
+    margin: 0;
+    color: var(--color-text-sub);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.my-page .profile-empty {
+    padding: 30px 16px;
+    color: var(--color-text-sub);
+    text-align: center;
+}
+
+.my-page .profile-empty[hidden] {
+    display: none;
+}
+
+.profile-edit-page .edit-shell {
+    width: min(100% - 48px, 720px);
+    margin: 0 auto;
+    padding: 48px 0 80px;
+}
+
+.profile-edit-page .edit-shell > h1 {
+    margin: 0 0 24px;
+    color: var(--color-text);
+    font-family: var(--font-section);
+    font-size: clamp(26px, 4vw, 32px);
+    font-weight: 600;
+}
+
+.profile-edit-page .edit-form {
+    padding: 28px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .8);
+}
+
+.profile-edit-page .edit-form > label {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-edit-page .edit-form input:not([type="file"]),
+.profile-edit-page .edit-form textarea {
+    display: block;
+    width: 100%;
+    margin-top: 7px;
+    padding: 11px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+}
+
+.profile-edit-page .edit-form input:focus,
+.profile-edit-page .edit-form textarea:focus {
+    border-color: var(--color-primary);
+}
+
+.profile-edit-page .edit-form textarea {
+    resize: vertical;
+}
+
+.profile-edit-page .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.profile-edit-page .form-actions a,
+.profile-edit-page .form-actions button {
+    min-height: 44px;
+    padding: 9px 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-primary);
+    border-radius: 5px;
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color .2s ease, color .2s ease;
+}
+
+.profile-edit-page .form-actions a:hover {
+    background: var(--color-beige);
+}
+
+.profile-edit-page .form-actions button {
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.profile-edit-page .form-actions button:hover {
+    border-color: var(--color-primary-hover);
+    background: var(--color-primary-hover);
+}
+
+.profile-edit-page #formStatus {
+    min-height: 22px;
+    margin: 8px 0 0;
+    color: var(--color-success);
+    font-size: 13px;
+}
+
+.my-page [hidden],
+.profile-edit-page [hidden] {
+    display: none !important;
+}
+
+@media (max-width: 900px) {
+    .my-page .product-grid,
+    .my-page .review-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
 @media (max-width: 700px) {
-
-    /* ヘッダー */
-
     .topbar {
         height: 72px;
         padding: 0 15px;
@@ -565,101 +550,72 @@ a {
         font-size: 12px;
     }
 
-    /* ページ全体 */
-
-    .page-shell {
-        padding: 30px 14px 60px;
+    .my-page .page-shell,
+    .profile-edit-page .edit-shell {
+        width: calc(100% - 28px);
+        padding: 30px 0 60px;
     }
 
-    /* プロフィール */
-
-    .profile-head {
+    .my-page .profile-head {
         align-items: flex-start;
-        flex-wrap: wrap;
         gap: 16px;
-        padding: 22px;
+        padding: 20px;
     }
 
-    .avatar {
+    .my-page .avatar {
         width: 84px;
         height: 84px;
+        flex-basis: 84px;
         font-size: 30px;
     }
 
-    .profile-copy {
-        flex: 1;
+    .my-page .profile-copy {
         min-width: 150px;
     }
 
-    .profile-copy h1 {
+    .my-page .profile-copy h1 {
         font-size: 23px;
     }
 
-    .rating {
-        flex-wrap: wrap;
-        gap: 5px;
+    .my-page .profile-head > .edit-button {
+        flex: 1 1 100%;
     }
 
-    .profile-head > .edit-button {
-        width: 100%;
-        text-align: center;
-    }
-
-    /* タブ */
-
-    .tabs {
+    .my-page .tabs {
         gap: 5px;
         margin: 22px 0 15px;
     }
 
-    .tab {
-        padding: 12px 5px;
+    .my-page .tab {
+        padding: 10px 4px;
         font-size: 13px;
     }
 
-    /* パネル */
-
-    .tab-panel {
+    .my-page .tab-panel {
         padding: 18px;
     }
 
-    .panel-heading h2 {
+    .my-page .panel-heading h2 {
         font-size: 18px;
     }
 
-    /* 商品・評価一覧 */
-
-    .product-grid,
-    .review-list {
-        grid-template-columns: 1fr;
-    }
-
-    /* 編集フォーム */
-
-    .edit-shell {
-        padding: 30px 14px;
-    }
-
-    .edit-shell h1 {
-        font-size: 25px;
-    }
-
-    .edit-form {
+    .profile-edit-page .edit-form {
         padding: 20px;
-    }
-
-    .form-actions {
-        flex-wrap: wrap;
     }
 }
 
+@media (max-width: 520px) {
+    .my-page .product-grid,
+    .my-page .review-list {
+        grid-template-columns: 1fr;
+    }
 
-/* =========================
-   小型スマートフォン対応
-========================= */
+    .profile-edit-page .form-actions > * {
+        flex: 1 1 100%;
+    }
+}
 
 @media (max-width: 380px) {
-
     .topbar {
         padding: 0 10px;
     }
@@ -680,28 +636,25 @@ a {
         font-size: 11px;
     }
 
-    .profile-head {
-        padding: 16px;
-    }
-
-    .tab-panel {
+    .my-page .profile-head,
+    .my-page .tab-panel {
         padding: 14px;
     }
-}
 
-
-/* =========================
-   アニメーション抑制
-========================= */
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
+    .profile-edit-page .edit-form {
+        padding: 16px;
     }
 }
->>>>>>> buy
+
+@media (prefers-reduced-motion: reduce) {
+    .my-page *,
+    .my-page *::before,
+    .my-page *::after,
+    .profile-edit-page *,
+    .profile-edit-page *::before,
+    .profile-edit-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}

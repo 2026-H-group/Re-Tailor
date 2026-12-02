@@ -1,162 +1,134 @@
-.follow-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 12px !important;
+.my-page .follow-list-panel {
+    position: fixed;
+    z-index: 81;
+    top: 16px;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    width: min(480px, calc(100vw - 32px));
+    max-height: min(70vh, 560px);
+    padding: 16px;
+    transform: translateX(-50%);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    box-shadow: 0 16px 48px rgba(53, 54, 47, .2);
 }
 
-.follow-stat {
-  position: relative;
-  z-index: 82;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 4px 0;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
+.my-page .follow-list-panel.above-trigger {
+    transform: translate(-50%, -100%);
 }
 
-.follow-stat:hover span,
-.follow-stat:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.my-page .follow-list-panel[hidden] {
+    display: none;
 }
 
-.follow-stat:focus-visible,
-.follow-list-close:focus-visible,
-.unfollow-button:focus-visible {
-  outline: 2px solid #333;
-  outline-offset: 3px;
+.my-page .follow-list-heading {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--color-divider);
 }
 
-.follow-list-panel {
-  position: fixed;
-  z-index: 81;
-  top: 16px;
-  left: 50%;
-  display: flex;
-  flex-direction: column;
-  width: min(480px, calc(100vw - 32px));
-  max-height: min(70vh, 560px);
-  padding: 16px;
-  transform: translateX(-50%);
-  border: 1px solid var(--line);
-  background: var(--white);
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+.my-page .follow-list-heading h2 {
+    margin: 0;
+    color: var(--color-text);
+    font-family: var(--font-section);
+    font-size: 18px;
 }
 
-.follow-list-panel.above-trigger {
-  transform: translate(-50%, -100%);
+.my-page .follow-list-close,
+.my-page .unfollow-button {
+    min-height: 34px;
+    padding: 6px 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
 }
 
-.follow-list-panel[hidden] {
-  display: none;
+.my-page .follow-list-close:hover,
+.my-page .unfollow-button:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
 }
 
-.follow-list-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--line);
+.my-page .follow-list {
+    overflow-y: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.follow-list-heading h2 {
-  margin: 0;
-  font-size: 16px;
+.my-page .follow-list-backdrop {
+    position: fixed;
+    z-index: 80;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: rgba(53, 54, 47, .42);
+    cursor: default;
 }
 
-.follow-list-heading {
-  flex: 0 0 auto;
+.my-page .follow-list-backdrop[hidden] {
+    display: none;
 }
 
-.follow-list-close,
-.unfollow-button {
-  padding: 6px 10px;
-  border: 1px solid var(--line);
-  background: var(--white);
-  color: var(--text);
-  font: inherit;
-  font-size: 13px;
-  cursor: pointer;
+body.my-page.follow-list-open {
+    overflow: hidden;
 }
 
-.follow-list {
-  overflow-y: auto;
-  min-height: 0;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.my-page .follow-list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--color-divider);
 }
 
-.follow-list-backdrop {
-  position: fixed;
-  z-index: 80;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  padding: 0;
-  border: 0;
-  background: rgba(0, 0, 0, 0.42);
-  cursor: default;
+.my-page .follow-list-item:last-child {
+    border-bottom: 0;
 }
 
-.follow-list-backdrop[hidden] {
-  display: none;
+.my-page .follow-list-name {
+    overflow-wrap: anywhere;
 }
 
-body.follow-list-open {
-  overflow: hidden;
+.my-page .follow-list-name[href] {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
-.follow-list-item {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 48px;
-  padding: 7px 0;
-  border-bottom: 1px solid var(--line);
+.my-page .follow-list-empty {
+    padding: 14px 0;
+    color: var(--color-text-sub);
 }
 
-.follow-list-item:last-child {
-  border-bottom: 0;
-}
-
-.follow-list-name {
-  overflow-wrap: anywhere;
-}
-
-.follow-list-name[href] {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.follow-list-name[href]:hover {
-  color: var(--accent);
-}
-
-.unfollow-button:hover {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--white);
-}
-
-.follow-list-empty {
-  padding: 14px 0;
-  color: var(--sub);
+.my-page .follow-stat:focus-visible,
+.my-page .follow-list-close:focus-visible,
+.my-page .unfollow-button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
 }
 
 @media (max-width: 600px) {
-  .follow-list-panel {
-    padding: 12px;
-  }
+    .my-page .follow-list-panel {
+        padding: 12px;
+    }
 
-  .follow-list-item {
-    align-items: flex-start;
-  }
+    .my-page .follow-list-item {
+        align-items: flex-start;
+    }
 }
