@@ -1,24 +1,35 @@
 const STORAGE_KEY = "reTailorMyCloset";
 const categories = {
-  tops: { label: "トップス", fields: [["categoryDetail", "カテゴリー", "Tシャツ / シャツ / ニット / その他", "text"], ["color", "カラー", "例：ホワイト", "text"], ["size", "サイズ", "例：M", "text"], ["length", "着丈（cm）", "例：68", "number"], ["width", "身幅（cm）", "例：52", "number"], ["sleeve", "袖丈（cm）", "例：60", "number"]] },
-  bottoms: { label: "ボトムス", fields: [["categoryDetail", "カテゴリー", "パンツ / スカート / その他", "text"], ["color", "カラー", "例：ブラック", "text"], ["size", "サイズ", "例：M", "text"], ["totalLength", "総丈（cm）", "例：98", "number"], ["waist", "ウエスト（cm）", "例：72", "number"], ["riseInseam", "股上・股下（cm）", "例：30 / 68", "text"]] },
-  outer: { label: "アウター", fields: [["color", "カラー", "例：カーキ", "text"], ["size", "サイズ", "例：L", "text"], ["length", "着丈（cm）", "例：72", "number"], ["width", "身幅（cm）", "例：58", "number"], ["sleeve", "袖丈（cm）", "例：62", "number"]] },
-  shoes: { label: "靴", fields: [["categoryDetail", "カテゴリー", "スニーカー / ブーツ / サンダル / その他", "text"], ["color", "カラー", "例：ホワイト", "text"], ["size", "サイズ（cm）", "例：24.5", "text"]] },
-  accessories: { label: "アクセサリー", fields: [["categoryDetail", "カテゴリー", "バッグ / 帽子 / ネックレス / その他", "text"], ["color", "カラー", "例：シルバー", "text"], ["size", "サイズ", "例：フリー", "text"]] }
+  tops: { label: "トップス", fields: [["color", "カラー", "", "select"], ["size", "サイズ", "", "select"], ["length", "着丈（cm）", "例：68", "number"], ["width", "身幅（cm）", "例：52", "number"], ["sleeve", "袖丈（cm）", "例：60", "number"]] },
+  bottoms: { label: "ボトムス", fields: [["color", "カラー", "", "select"], ["size", "サイズ", "", "select"], ["totalLength", "総丈（cm）", "例：98", "number"], ["waist", "ウエスト（cm）", "例：72", "number"], ["riseInseam", "股上・股下（cm）", "例：30 / 68", "text"]] },
+  outer: { label: "アウター", fields: [["color", "カラー", "", "select"], ["size", "サイズ", "", "select"], ["length", "着丈（cm）", "例：72", "number"], ["width", "身幅（cm）", "例：58", "number"], ["sleeve", "袖丈（cm）", "例：62", "number"]] },
+  shoes: { label: "靴", fields: [["color", "カラー", "", "select"], ["size", "サイズ（cm）", "", "select"]] },
+  accessories: { label: "アクセサリー", fields: [["color", "カラー", "", "select"], ["size", "サイズ", "", "select"]] }
 };
 const styleOptions = ["コンサバ", "トラッド", "きれいめカジュアル", "フェミニン", "アメカジ", "スポカジ", "ストリート", "ベーシック", "ミニマル", "モード", "ガーリー", "エレガンス"];
-const extraFields = [["season", "季節", "春 / 夏 / 秋 / 冬 / オールシーズン", "text"], ["style", "系統", "", "select"]];
+const colorOptions = ["ブラック", "ホワイト", "グレー", "ベージュ", "ブラウン", "カーキ", "グリーン", "ブルー", "ネイビー", "レッド", "ピンク", "パープル", "イエロー", "オレンジ", "ナチュラル", "アイボリー", "インディゴ", "生成り", "シルバー", "ゴールド", "ミックス"];
+const clothingSizeOptions = ["XS", "S", "M", "L", "XL", "XXL", "フリー"];
+const shoeSizeOptions = Array.from({ length: 17 }, (_, index) => (21 + index * 0.5).toFixed(1));
+const accessorySizeOptions = ["小", "中", "大", "フリー"];
+const seasonOptions = ["春", "夏", "秋", "冬", "オールシーズン"];
+const extraFields = [["season", "季節", "", "select"], ["style", "系統", "", "select"]];
 const categoryOrder = Object.keys(categories);
 const $ = (id) => document.getElementById(id);
 const getItems = () => JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 const saveItems = (items) => localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
 
 function renderFields() {
-  const config = categories[$("category").value];
+  const category = $("category").value;
+  const config = categories[category];
   const fields = config.fields.concat(extraFields);
   $("categoryFields").innerHTML = `<p class="field-note">${config.label}の登録項目</p><div class="field-grid">${fields.map(([id, label, placeholder, type]) => {
-    const control = type === "select"
-      ? `<select id="${id}" name="${id}"><option value="">選択してください</option>${styleOptions.map((option) => `<option value="${option}">${option}</option>`).join("")}</select>`
+    const options = id === "color" ? colorOptions
+      : id === "size" ? (category === "shoes" ? shoeSizeOptions : category === "accessories" ? accessorySizeOptions : clothingSizeOptions)
+      : id === "season" ? seasonOptions
+      : id === "style" ? styleOptions
+      : null;
+    const control = options
+      ? `<select id="${id}" name="${id}"><option value="">選択してください</option>${options.map((option) => `<option value="${option}">${option}</option>`).join("")}</select>`
       : `<input id="${id}" name="${id}" type="${type}" placeholder="${placeholder}">`;
     const optional = id === "style" ? "<span>任意</span>" : "";
     return `<div class="field"><label for="${id}">${label}${optional}</label>${control}</div>`;

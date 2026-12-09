@@ -5,6 +5,7 @@ const searchInput = document.getElementById("searchInput");
 const results = document.getElementById("searchResults");
 const status = document.getElementById("searchStatus");
 const emptyState = document.getElementById("emptyState");
+const cartCount = document.getElementById("cartCount");
 const fields = {
   style: document.getElementById("styleFilter"),
   category: document.getElementById("categoryFilter"),
@@ -60,6 +61,7 @@ function renderResults() {
   emptyState.hidden = visible.length > 0;
 }
 
+cartCount.textContent = JSON.parse(localStorage.getItem("reTailorCart") || "[]").length;
 searchInput.value = new URLSearchParams(window.location.search).get("q") || "";
 searchForm.addEventListener("submit", (event) => { event.preventDefault(); renderResults(); });
 searchInput.addEventListener("input", renderResults);
